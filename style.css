@@ -1,0 +1,95 @@
+ /* 1.Make the footer's text smaller, 14px. */
+
+ /* 2.Give the cards a subtle shadow on hover. Hint:
+  .product-card:hover matches a card while the mouse is over it, 
+ and box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); adds a shadow.
+
+3.In developer tools, select a card and change its padding to 0 in the Styles panel.
+ What happens? Is the change saved in your file? */
+
+h1 {
+  color:black;
+  font-size: 32px;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+  background: #f9fafb;
+  line-height: 1.5;
+}
+
+header {
+  background: #14532d;
+  color: white;
+  padding: 24px 16px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+#product-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.product-card {
+  background: green;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+    flex: 1 1 300px;
+
+}
+
+.product-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 20px;
+  margin: 0;
+}
+
+.stock {
+  color:    black;
+  margin: 4px 0 0;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  color: #6b7280;
+  padding: 24px 16px;
+  font-size: 14px;
+}
+.product-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+@media (min-width: 900px) {
+  header h1 {
+    font-size: 40px;
+  }
+}
+
+
+ /* ANSWR 3# The text touches the card's border, which shows what padding was doing. The change is not saved: developer tools change only what you see now, and a refresh brings your file back. 
+ It's a quick way to try ideas before you write them in styles.css. */
+
